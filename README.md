@@ -4,7 +4,7 @@ For Discord stable ONLY. Windows ONLY.
 
 ## Start
 
-1. Prepare a CSS file encoded in UTF-8.
+1. Prepare a css file encoded in UTF-8.
 2. Drag that file onto `Injector-Discord.bat`.
 3. Let the program run for about ten seconds. Discord closes, reopens, and your style appears.
 4. To switch styles, drop another file on the same launcher. To return to the default look, restart Discord in the usual way.
