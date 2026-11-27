@@ -1,10 +1,8 @@
-# Discord CSS Injector for Windows
+# Discord CSS Injector WINDOWS
 
-Version 1.0.0 — Windows 10 or 11, Discord Stable.
+For Discord stable ONLY. Windows ONLY.
 
-This tool applies a CSS file of your choice to Discord on your PC. Drop the file on the launcher, and the tool locates Discord, restarts it, and loads your style. Discord files are left untouched and nothing is sent over the internet: everything happens on your machine.
-
-## Quick start
+## Start
 
 1. Prepare a CSS file encoded in UTF-8.
 2. Drag that file onto `Injector-Discord.bat`.
@@ -13,7 +11,7 @@ This tool applies a CSS file of your choice to Discord on your PC. Drop the file
 
 Keep `inject.ps1` in the same folder as the `.bat` file.
 
-## How it works
+## How it work
 
 The launcher hands the work to PowerShell, which carries out the following steps:
 
